@@ -132,6 +132,6 @@
   </g>
 
   <!-- footer -->
-  <text x="96" y="790" font-size="22" fill="#5b6779">github.com/flyxl/datazen  ·  flyxl.github.io/datazen</text>
+  <text x="96" y="790" font-size="22" fill="#5b6779">github.com/flyxl/datazen  ·  flyxl.github.io/datazen-site</text>
   <text x="96" y="824" font-size="20" fill="#3f4a5c">SQLite 示例库开箱即用，3 分钟上手</text>
 </svg>

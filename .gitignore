@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+# Derived 16:9 video set — a downscale of assets/screenshots/, rebuilt with
+# `node ../datazen/scripts/normalize-screenshots.mjs --target 1920x1080 --out assets/screenshots-video`.
+# Never committed: the stills it is generated from already are.
+assets/screenshots-video/

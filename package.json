@@ -1,0 +1,17 @@
+{
+  "name": "datazen-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=21"
+  },
+  "scripts": {
+    "build:blog": "node scripts/build-blog-pages.mjs",
+    "build:video": "node scripts/build-demo-video.mjs",
+    "check:seo": "node scripts/check-site-seo.mjs"
+  },
+  "dependencies": {
+    "marked": "^18.0.0"
+  }
+}
